@@ -1,5 +1,4 @@
 import SwiftUI
-import VoiceChangerCore
 
 struct ContentView: View {
     @ObservedObject var model: AppModel
@@ -8,20 +7,26 @@ struct ContentView: View {
         VStack(alignment: .leading, spacing: 14) {
             GroupBox("Audio Routing") {
                 VStack(spacing: 10) {
-                    Picker("Input", selection: Binding(
-                        get: { model.selectedInputDeviceID ?? "system-default" },
-                        set: { model.updateInput(to: $0 == "system-default" ? nil : $0) }
-                    )) {
+                    Picker(
+                        "Input",
+                        selection: Binding(
+                            get: { model.selectedInputDeviceID ?? "system-default" },
+                            set: { model.updateInput(to: $0 == "system-default" ? nil : $0) }
+                        )
+                    ) {
                         Text("System Default").tag("system-default")
                         ForEach(model.inputDevices) { device in
                             Text(device.name).tag(device.id)
                         }
                     }
 
-                    Picker("Output", selection: Binding(
-                        get: { model.selectedOutputDeviceID ?? "system-default" },
-                        set: { model.updateOutput(to: $0 == "system-default" ? nil : $0) }
-                    )) {
+                    Picker(
+                        "Output",
+                        selection: Binding(
+                            get: { model.selectedOutputDeviceID ?? "system-default" },
+                            set: { model.updateOutput(to: $0 == "system-default" ? nil : $0) }
+                        )
+                    ) {
                         Text("System Default").tag("system-default")
                         ForEach(model.outputDevices) { device in
                             Text(device.name).tag(device.id)
@@ -32,10 +37,13 @@ struct ContentView: View {
             }
 
             GroupBox("Timbre") {
-                Picker("Voice", selection: Binding(
-                    get: { model.selectedTimbre },
-                    set: { model.updateTimbre(to: $0) }
-                )) {
+                Picker(
+                    "Voice",
+                    selection: Binding(
+                        get: { model.selectedTimbre },
+                        set: { model.updateTimbre(to: $0) }
+                    )
+                ) {
                     ForEach(TimbrePreset.allCases) { timbre in
                         Text(timbre.displayName).tag(timbre)
                     }
@@ -47,13 +55,17 @@ struct ContentView: View {
                 Button {
                     model.togglePause()
                 } label: {
-                    Label(model.isPaused ? "Resume" : "Pause", systemImage: model.isPaused ? "play.fill" : "pause.fill")
+                    Label(
+                        model.isPaused ? "Resume" : "Pause",
+                        systemImage: model.isPaused ? "play.fill" : "pause.fill")
                 }
 
                 Button {
                     model.toggleRecording()
                 } label: {
-                    Label(model.isRecording ? "Stop Recording" : "Record", systemImage: model.isRecording ? "stop.circle.fill" : "record.circle")
+                    Label(
+                        model.isRecording ? "Stop Recording" : "Record",
+                        systemImage: model.isRecording ? "stop.circle.fill" : "record.circle")
                 }
                 .tint(model.isRecording ? .red : .accentColor)
             }

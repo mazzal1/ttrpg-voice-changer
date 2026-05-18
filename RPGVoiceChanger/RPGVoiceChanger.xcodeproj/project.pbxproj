@@ -1,0 +1,618 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		81E0181A2FBB59B500654C33 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 81E018192FBB59B500654C33 /* AVFoundation.framework */; };
+		81E0181C2FBB59C000654C33 /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 81E0181B2FBB59C000654C33 /* CoreAudio.framework */; };
+		81E0181E2FBB59D700654C33 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 81E0181D2FBB59D700654C33 /* AudioToolbox.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		81E017E82FBB535F00654C33 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 81E017D02FBB535E00654C33 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81E017D72FBB535E00654C33;
+			remoteInfo = RPGVoiceChanger;
+		};
+		81E017F22FBB535F00654C33 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 81E017D02FBB535E00654C33 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81E017D72FBB535E00654C33;
+			remoteInfo = RPGVoiceChanger;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		81E017D82FBB535E00654C33 /* RPGVoiceChanger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RPGVoiceChanger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81E017E72FBB535F00654C33 /* RPGVoiceChangerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPGVoiceChangerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		81E017F12FBB535F00654C33 /* RPGVoiceChangerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPGVoiceChangerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		81E018192FBB59B500654C33 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		81E0181B2FBB59C000654C33 /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		81E0181D2FBB59D700654C33 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		81E018172FBB58CE00654C33 /* Exceptions for "RPGVoiceChanger" folder in "RPGVoiceChanger" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 81E017D72FBB535E00654C33 /* RPGVoiceChanger */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		81E017DA2FBB535E00654C33 /* RPGVoiceChanger */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				81E018172FBB58CE00654C33 /* Exceptions for "RPGVoiceChanger" folder in "RPGVoiceChanger" target */,
+			);
+			path = RPGVoiceChanger;
+			sourceTree = "<group>";
+		};
+		81E017EA2FBB535F00654C33 /* RPGVoiceChangerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RPGVoiceChangerTests;
+			sourceTree = "<group>";
+		};
+		81E017F42FBB535F00654C33 /* RPGVoiceChangerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RPGVoiceChangerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		81E017D52FBB535E00654C33 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81E0181E2FBB59D700654C33 /* AudioToolbox.framework in Frameworks */,
+				81E0181C2FBB59C000654C33 /* CoreAudio.framework in Frameworks */,
+				81E0181A2FBB59B500654C33 /* AVFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81E017E42FBB535F00654C33 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81E017EE2FBB535F00654C33 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		81E017CF2FBB535E00654C33 = {
+			isa = PBXGroup;
+			children = (
+				81E017DA2FBB535E00654C33 /* RPGVoiceChanger */,
+				81E017EA2FBB535F00654C33 /* RPGVoiceChangerTests */,
+				81E017F42FBB535F00654C33 /* RPGVoiceChangerUITests */,
+				81E018182FBB59B500654C33 /* Frameworks */,
+				81E017D92FBB535E00654C33 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81E017D92FBB535E00654C33 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				81E017D82FBB535E00654C33 /* RPGVoiceChanger.app */,
+				81E017E72FBB535F00654C33 /* RPGVoiceChangerTests.xctest */,
+				81E017F12FBB535F00654C33 /* RPGVoiceChangerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		81E018182FBB59B500654C33 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				81E0181D2FBB59D700654C33 /* AudioToolbox.framework */,
+				81E0181B2FBB59C000654C33 /* CoreAudio.framework */,
+				81E018192FBB59B500654C33 /* AVFoundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		81E017D72FBB535E00654C33 /* RPGVoiceChanger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81E017FB2FBB535F00654C33 /* Build configuration list for PBXNativeTarget "RPGVoiceChanger" */;
+			buildPhases = (
+				81E017D42FBB535E00654C33 /* Sources */,
+				81E017D52FBB535E00654C33 /* Frameworks */,
+				81E017D62FBB535E00654C33 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				81E017DA2FBB535E00654C33 /* RPGVoiceChanger */,
+			);
+			name = RPGVoiceChanger;
+			packageProductDependencies = (
+			);
+			productName = RPGVoiceChanger;
+			productReference = 81E017D82FBB535E00654C33 /* RPGVoiceChanger.app */;
+			productType = "com.apple.product-type.application";
+		};
+		81E017E62FBB535F00654C33 /* RPGVoiceChangerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81E017FE2FBB535F00654C33 /* Build configuration list for PBXNativeTarget "RPGVoiceChangerTests" */;
+			buildPhases = (
+				81E017E32FBB535F00654C33 /* Sources */,
+				81E017E42FBB535F00654C33 /* Frameworks */,
+				81E017E52FBB535F00654C33 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81E017E92FBB535F00654C33 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				81E017EA2FBB535F00654C33 /* RPGVoiceChangerTests */,
+			);
+			name = RPGVoiceChangerTests;
+			packageProductDependencies = (
+			);
+			productName = RPGVoiceChangerTests;
+			productReference = 81E017E72FBB535F00654C33 /* RPGVoiceChangerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		81E017F02FBB535F00654C33 /* RPGVoiceChangerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81E018012FBB535F00654C33 /* Build configuration list for PBXNativeTarget "RPGVoiceChangerUITests" */;
+			buildPhases = (
+				81E017ED2FBB535F00654C33 /* Sources */,
+				81E017EE2FBB535F00654C33 /* Frameworks */,
+				81E017EF2FBB535F00654C33 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81E017F32FBB535F00654C33 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				81E017F42FBB535F00654C33 /* RPGVoiceChangerUITests */,
+			);
+			name = RPGVoiceChangerUITests;
+			packageProductDependencies = (
+			);
+			productName = RPGVoiceChangerUITests;
+			productReference = 81E017F12FBB535F00654C33 /* RPGVoiceChangerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		81E017D02FBB535E00654C33 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					81E017D72FBB535E00654C33 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					81E017E62FBB535F00654C33 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 81E017D72FBB535E00654C33;
+					};
+					81E017F02FBB535F00654C33 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 81E017D72FBB535E00654C33;
+					};
+				};
+			};
+			buildConfigurationList = 81E017D32FBB535E00654C33 /* Build configuration list for PBXProject "RPGVoiceChanger" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 81E017CF2FBB535E00654C33;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 81E017D92FBB535E00654C33 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				81E017D72FBB535E00654C33 /* RPGVoiceChanger */,
+				81E017E62FBB535F00654C33 /* RPGVoiceChangerTests */,
+				81E017F02FBB535F00654C33 /* RPGVoiceChangerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		81E017D62FBB535E00654C33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81E017E52FBB535F00654C33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81E017EF2FBB535F00654C33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		81E017D42FBB535E00654C33 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81E017E32FBB535F00654C33 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81E017ED2FBB535F00654C33 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		81E017E92FBB535F00654C33 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 81E017D72FBB535E00654C33 /* RPGVoiceChanger */;
+			targetProxy = 81E017E82FBB535F00654C33 /* PBXContainerItemProxy */;
+		};
+		81E017F32FBB535F00654C33 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 81E017D72FBB535E00654C33 /* RPGVoiceChanger */;
+			targetProxy = 81E017F22FBB535F00654C33 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		81E017F92FBB535F00654C33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 35DX88Q426;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		81E017FA2FBB535F00654C33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 35DX88Q426;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		81E017FC2FBB535F00654C33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 35DX88Q426;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RPGVoiceChanger/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs microphone access to capture voice input for real-time voice changing.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mazzal1.RPGVoiceChanger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		81E017FD2FBB535F00654C33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 35DX88Q426;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RPGVoiceChanger/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs microphone access to capture voice input for real-time voice changing.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mazzal1.RPGVoiceChanger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		81E017FF2FBB535F00654C33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 35DX88Q426;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mazzal1.rpgvoicechanger.RPGVoiceChangerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPGVoiceChanger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RPGVoiceChanger";
+			};
+			name = Debug;
+		};
+		81E018002FBB535F00654C33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 35DX88Q426;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mazzal1.rpgvoicechanger.RPGVoiceChangerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPGVoiceChanger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RPGVoiceChanger";
+			};
+			name = Release;
+		};
+		81E018022FBB535F00654C33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 35DX88Q426;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mazzal1.rpgvoicechanger.RPGVoiceChangerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = RPGVoiceChanger;
+			};
+			name = Debug;
+		};
+		81E018032FBB535F00654C33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 35DX88Q426;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mazzal1.rpgvoicechanger.RPGVoiceChangerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = RPGVoiceChanger;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		81E017D32FBB535E00654C33 /* Build configuration list for PBXProject "RPGVoiceChanger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81E017F92FBB535F00654C33 /* Debug */,
+				81E017FA2FBB535F00654C33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81E017FB2FBB535F00654C33 /* Build configuration list for PBXNativeTarget "RPGVoiceChanger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81E017FC2FBB535F00654C33 /* Debug */,
+				81E017FD2FBB535F00654C33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81E017FE2FBB535F00654C33 /* Build configuration list for PBXNativeTarget "RPGVoiceChangerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81E017FF2FBB535F00654C33 /* Debug */,
+				81E018002FBB535F00654C33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81E018012FBB535F00654C33 /* Build configuration list for PBXNativeTarget "RPGVoiceChangerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81E018022FBB535F00654C33 /* Debug */,
+				81E018032FBB535F00654C33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 81E017D02FBB535E00654C33 /* Project object */;
+}

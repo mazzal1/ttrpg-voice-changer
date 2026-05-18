@@ -1,25 +1,25 @@
 import Foundation
 
-public struct AudioDevice: Equatable, Identifiable, Sendable {
-    public let id: String
-    public let name: String
-    public let isSystemDefault: Bool
+struct AudioDevice: Equatable, Identifiable, Sendable {
+    let id: String
+    let name: String
+    let isSystemDefault: Bool
 
-    public init(id: String, name: String, isSystemDefault: Bool = false) {
+    init(id: String, name: String, isSystemDefault: Bool = false) {
         self.id = id
         self.name = name
         self.isSystemDefault = isSystemDefault
     }
 }
 
-public enum TimbrePreset: String, CaseIterable, Identifiable, Sendable {
+enum TimbrePreset: String, CaseIterable, Identifiable, Sendable {
     case deepMonstrous
     case adultMale
     case adultFemale
 
-    public var id: String { rawValue }
+    var id: String { rawValue }
 
-    public var displayName: String {
+    var displayName: String {
         switch self {
         case .deepMonstrous:
             return "Deep Monstrous"
@@ -30,7 +30,7 @@ public enum TimbrePreset: String, CaseIterable, Identifiable, Sendable {
         }
     }
 
-    public var processingProfile: TimbreProcessingProfile {
+    var processingProfile: TimbreProcessingProfile {
         switch self {
         case .deepMonstrous:
             return .init(pitch: -420, rate: 0.87, reverbBlend: 18, distortionPreGain: -8)
@@ -42,13 +42,13 @@ public enum TimbrePreset: String, CaseIterable, Identifiable, Sendable {
     }
 }
 
-public struct TimbreProcessingProfile: Equatable, Sendable {
-    public let pitch: Float
-    public let rate: Float
-    public let reverbBlend: Float
-    public let distortionPreGain: Float
+struct TimbreProcessingProfile: Equatable, Sendable {
+    let pitch: Float
+    let rate: Float
+    let reverbBlend: Float
+    let distortionPreGain: Float
 
-    public init(pitch: Float, rate: Float, reverbBlend: Float, distortionPreGain: Float) {
+    init(pitch: Float, rate: Float, reverbBlend: Float, distortionPreGain: Float) {
         self.pitch = pitch
         self.rate = rate
         self.reverbBlend = reverbBlend
@@ -56,12 +56,12 @@ public struct TimbreProcessingProfile: Equatable, Sendable {
     }
 }
 
-public protocol AudioDeviceProviding {
+protocol AudioDeviceProviding {
     func inputDevices() throws -> [AudioDevice]
     func outputDevices() throws -> [AudioDevice]
 }
 
-public protocol LiveVoiceChanging {
+protocol LiveVoiceChanging {
     func configure(inputDeviceID: String?, outputDeviceID: String?) throws
     func startIfNeeded() throws
     func pause() throws
@@ -71,20 +71,20 @@ public protocol LiveVoiceChanging {
     func stopRecording() throws -> URL?
 }
 
-public final class VoiceChangerViewModel {
-    public private(set) var inputDevices: [AudioDevice]
-    public private(set) var outputDevices: [AudioDevice]
-    public private(set) var selectedInputDeviceID: String?
-    public private(set) var selectedOutputDeviceID: String?
-    public private(set) var selectedTimbre: TimbrePreset
-    public private(set) var isPaused: Bool
-    public private(set) var isRecording: Bool
-    public private(set) var recordings: [URL]
+final class VoiceChangerViewModel {
+    private(set) var inputDevices: [AudioDevice]
+    private(set) var outputDevices: [AudioDevice]
+    private(set) var selectedInputDeviceID: String?
+    private(set) var selectedOutputDeviceID: String?
+    private(set) var selectedTimbre: TimbrePreset
+    private(set) var isPaused: Bool
+    private(set) var isRecording: Bool
+    private(set) var recordings: [URL]
 
     private let deviceProvider: AudioDeviceProviding
     private let voiceChanger: LiveVoiceChanging
 
-    public init(deviceProvider: AudioDeviceProviding, voiceChanger: LiveVoiceChanging) {
+    init(deviceProvider: AudioDeviceProviding, voiceChanger: LiveVoiceChanging) {
         self.deviceProvider = deviceProvider
         self.voiceChanger = voiceChanger
         self.inputDevices = []
@@ -97,33 +97,36 @@ public final class VoiceChangerViewModel {
         self.recordings = []
     }
 
-    public func load() throws {
+    func load() throws {
         inputDevices = try deviceProvider.inputDevices()
         outputDevices = try deviceProvider.outputDevices()
         selectedInputDeviceID = inputDevices.first(where: \.isSystemDefault)?.id
         selectedOutputDeviceID = outputDevices.first(where: \.isSystemDefault)?.id
 
-        try voiceChanger.configure(inputDeviceID: selectedInputDeviceID, outputDeviceID: selectedOutputDeviceID)
+        try voiceChanger.configure(
+            inputDeviceID: selectedInputDeviceID, outputDeviceID: selectedOutputDeviceID)
         try voiceChanger.apply(timbre: selectedTimbre)
         try voiceChanger.startIfNeeded()
     }
 
-    public func selectInput(deviceID: String?) throws {
+    func selectInput(deviceID: String?) throws {
         selectedInputDeviceID = deviceID
-        try voiceChanger.configure(inputDeviceID: selectedInputDeviceID, outputDeviceID: selectedOutputDeviceID)
+        try voiceChanger.configure(
+            inputDeviceID: selectedInputDeviceID, outputDeviceID: selectedOutputDeviceID)
     }
 
-    public func selectOutput(deviceID: String?) throws {
+    func selectOutput(deviceID: String?) throws {
         selectedOutputDeviceID = deviceID
-        try voiceChanger.configure(inputDeviceID: selectedInputDeviceID, outputDeviceID: selectedOutputDeviceID)
+        try voiceChanger.configure(
+            inputDeviceID: selectedInputDeviceID, outputDeviceID: selectedOutputDeviceID)
     }
 
-    public func select(timbre: TimbrePreset) throws {
+    func select(timbre: TimbrePreset) throws {
         selectedTimbre = timbre
         try voiceChanger.apply(timbre: timbre)
     }
 
-    public func togglePause() throws {
+    func togglePause() throws {
         if isPaused {
             try voiceChanger.resume()
         } else {
@@ -132,7 +135,7 @@ public final class VoiceChangerViewModel {
         isPaused.toggle()
     }
 
-    public func toggleRecording() throws {
+    func toggleRecording() throws {
         if isRecording {
             if let url = try voiceChanger.stopRecording() {
                 recordings.insert(url, at: 0)

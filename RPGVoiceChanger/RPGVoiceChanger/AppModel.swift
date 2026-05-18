@@ -1,6 +1,5 @@
-import Foundation
 import Combine
-import VoiceChangerCore
+import Foundation
 
 @MainActor
 final class AppModel: ObservableObject {
@@ -16,13 +15,24 @@ final class AppModel: ObservableObject {
 
     private let coreViewModel: VoiceChangerViewModel
 
-    init(coreViewModel: VoiceChangerViewModel = VoiceChangerViewModel(deviceProvider: MacOSAudioDeviceProvider(), voiceChanger: AVFoundationLiveVoiceChanger())) {
+    init(
+        coreViewModel: VoiceChangerViewModel = VoiceChangerViewModel(
+            deviceProvider: MacOSAudioDeviceProvider(), voiceChanger: AVFoundationLiveVoiceChanger()
+        )
+    ) {
         self.coreViewModel = coreViewModel
     }
 
     func load() {
         execute {
-            try coreViewModel.load()
+            do {
+                try coreViewModel.load()
+            } catch {
+                // Log audio device loading errors but don't fail completely
+                NSLog(
+                    "[VoiceChanger] Warning: Audio device initialization had issues: %@",
+                    error.localizedDescription)
+            }
             syncFromCore()
         }
     }

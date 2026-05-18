@@ -2,8 +2,6 @@
 
 A macOS SwiftUI app for live voice-changing in tabletop RPG sessions.
 
-![UI Preview](docs/ui-preview.png)
-
 ## Features
 - Input/output device routing (defaults to system devices)
 - Live timbre presets:
@@ -13,15 +11,17 @@ A macOS SwiftUI app for live voice-changing in tabletop RPG sessions.
 - Pause / resume voice transformation
 - Record processed audio and save recordings locally
 
+## Requirements
+- macOS 13+
+- Xcode 26+
+
 ## Installation
-1. Use macOS 13+ with Xcode 15+.
-2. Clone the repository:
+1. Clone the repository:
    ```bash
    git clone https://github.com/mazzal1/ttrpg-voice-changer.git
-   cd ttrpg-voice-changer
    ```
-3. Open the folder as a Swift package in Xcode.
-4. Select the `TTRPGVoiceChangerApp` executable target and run.
+2. Open `RPGVoiceChanger/RPGVoiceChanger.xcodeproj` in Xcode.
+3. Select the `RPGVoiceChanger` scheme and a macOS destination, then run.
 
 ## Usage
 1. Pick `System Default` or a specific input/output device.
@@ -31,12 +31,13 @@ A macOS SwiftUI app for live voice-changing in tabletop RPG sessions.
 5. Find generated recordings under `~/Music/TTRPGVoiceChangerRecordings`.
 
 ## Testing
-Run core unit tests:
+Run unit tests from Xcode with **⌘U**, or from the terminal:
 ```bash
-swift test
+xcodebuild test -project RPGVoiceChanger/RPGVoiceChanger.xcodeproj -scheme RPGVoiceChanger -destination 'platform=macOS'
 ```
 
 ## Additional documentation
 - [Expanding the code base](docs/EXPANDING_CODEBASE.md)
 - [QA delivery test suite](docs/QA_DELIVERY_TEST_SUITE.md)
 - [Developer completion steps](docs/DEVELOPER_COMPLETION_STEPS.md)
+- [Runtime fixes](docs/RUNTIME_FIXES.md)

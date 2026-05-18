@@ -1,5 +1,13 @@
+//
+//  RPGVoiceChangerTests.swift
+//  RPGVoiceChangerTests
+//
+//  Created by Luca Mazzon on 18/05/26.
+//
+
 import XCTest
-@testable import VoiceChangerCore
+
+@testable import RPGVoiceChanger
 
 final class VoiceChangerViewModelTests: XCTestCase {
     func testLoadDefaultsToSystemDevicesAndStartsEngine() throws {
